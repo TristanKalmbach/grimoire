@@ -1,6 +1,6 @@
 // Opens the app without a connection. The card list and the collection are kept by the app itself.
 const name = 'grimoire-app' + self.location.search
-const assets = ["assets/index-CB65wSdq.js","assets/index-BotVT1Z7.css","assets/worker-DMpOtE2Z.js","assets/sqlite3-1OfyVWLO.wasm","assets/sqlite3-opfs-async-proxy-DZfWh9lZ.js"]
+const assets = ["assets/index-CSmn7FAJ.js","assets/index-CzEvDeJ3.css","assets/worker-CNWiZYZU.js","assets/sqlite3-1OfyVWLO.wasm","assets/sqlite3-opfs-async-proxy-DZfWh9lZ.js"]
 self.addEventListener('install', e => e.waitUntil(caches.open(name).then(c => c.addAll(['./', 'icon.svg', 'manifest.webmanifest', ...assets]))))
 self.addEventListener('activate', e => e.waitUntil((async () => { for (const k of await caches.keys()) if (k.startsWith('grimoire-app') && k !== name) await caches.delete(k); await self.clients.claim() })()))
 self.addEventListener('fetch', e => {
